@@ -15,6 +15,7 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 ## 🚀 Funcionalidades
 
 ### 📦 Gerenciamento de pedidos
+
 - Cadastro de pedidos;
 - Busca de pedidos por ID;
 - Atualização de status;
@@ -24,6 +25,7 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Processamento de reembolsos em casos de cancelamento.
 
 ### 🛵 Gerenciamento de entregadores
+
 - Cadastro de entregadores;
 - Associação de entregadores aos pedidos;
 - Remoção de associações;
@@ -31,6 +33,7 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Histórico de entregas realizadas.
 
 ### ⚙️ Regras de negócio implementadas
+
 - Validação dos IDs de pedidos e entregadores;
 - Limite de pedidos ativos conforme o tipo de veículo:
   - 🏍️ Moto: até 2 pedidos;
@@ -43,6 +46,7 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Priorização de pedidos com prioridade alta.
 
 ### 📊 Relatórios
+
 - Quantidade total de pedidos;
 - Pedidos pendentes;
 - Pedidos em rota;
@@ -81,34 +85,21 @@ Durante o desenvolvimento do projeto foram aplicados conceitos como:
 
 1. Clone este repositório:
 
-```bash
-git clone https://github.com/yguioliveira/fluxonorte.git
+```
+git clone https://github.com/yguioliveira/FluxoNorte.git
 ```
 
 2. Acesse a pasta do projeto:
 
-```bash
-cd fluxonorte
+```
+cd FluxoNorte
 ```
 
 3. Execute o arquivo principal:
 
-```bash
+```
 python fluxonorte.py
 ```
-
----
-
-## 📷 Demonstração
-
-Adicione aqui capturas de tela do sistema em execução.
-
-Exemplos:
-- Menu principal;
-- Cadastro de pedidos;
-- Associação de entregadores;
-- Relatórios;
-- Consulta de pedidos.
 
 ---
 
