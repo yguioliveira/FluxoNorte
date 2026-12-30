@@ -1,20 +1,12 @@
-# 🚚 FluxoNorte
+# FluxoNorte
 
 Sistema de gerenciamento logístico desenvolvido em Python com foco no controle de pedidos, entregadores e acompanhamento operacional das entregas.
 
 O projeto simula o funcionamento de uma central logística, aplicando regras de negócio para distribuição de pedidos, controle de disponibilidade dos entregadores e geração de relatórios gerenciais.
 
----
+## Funcionalidades
 
-## 🎯 Objetivo
-
-Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entregas, permitindo o cadastro de pedidos e entregadores, a associação entre eles e o acompanhamento do ciclo completo das entregas.
-
----
-
-## 🚀 Funcionalidades
-
-### 📦 Gerenciamento de pedidos
+### Gerenciamento de pedidos
 
 - Cadastro de pedidos;
 - Busca de pedidos por ID;
@@ -24,7 +16,7 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Controle de pagamento dos pedidos;
 - Processamento de reembolsos em casos de cancelamento.
 
-### 🛵 Gerenciamento de entregadores
+### Gerenciamento de entregadores
 
 - Cadastro de entregadores;
 - Associação de entregadores aos pedidos;
@@ -32,20 +24,20 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Consulta de entregadores disponíveis;
 - Histórico de entregas realizadas.
 
-### ⚙️ Regras de negócio implementadas
+### Regras de negócio implementadas
 
 - Validação dos IDs de pedidos e entregadores;
 - Limite de pedidos ativos conforme o tipo de veículo:
-  - 🏍️ Moto: até 2 pedidos;
-  - 🚗 Carro: até 3 pedidos;
-  - 🚐 Van: até 5 pedidos;
+  - Moto: até 2 pedidos;
+  - Carro: até 3 pedidos;
+  - Van: até 5 pedidos;
 - Impedimento de associação de pedidos cancelados ou já entregues;
 - Controle automático da disponibilidade dos entregadores;
 - Bloqueio da finalização de pedidos sem pagamento;
 - Geração automática de reembolso para pedidos pagos e posteriormente cancelados;
 - Priorização de pedidos com prioridade alta.
 
-### 📊 Relatórios
+### Relatórios
 
 - Quantidade total de pedidos;
 - Pedidos pendentes;
@@ -57,31 +49,29 @@ Desenvolver uma solução capaz de auxiliar no gerenciamento do fluxo de entrega
 - Reembolsos gerados;
 - Identificação do entregador com maior número de entregas.
 
----
+## Exemplo de relatório
 
-## 🛠️ Tecnologias utilizadas
+Saída de uma execução com um pedido e um entregador fictícios:
+
+```text
+Total de pedidos: 1
+Pedidos pendentes: 0
+Pedidos em rota: 0
+Pedidos entregues: 1
+Pedidos cancelados: 0
+Pedidos alta prioridade: 1
+Pedidos pagos: 1
+Reembolsos gerados: 0
+Entregador com maior numero de entregas: Entregador Exemplo
+Quantidade de entregas: 1
+```
+
+## Tecnologias utilizadas
 
 - Python 3
 - Biblioteca padrão do Python (`os`)
-- VS Code
 
----
-
-## 🧠 Conceitos aplicados
-
-Durante o desenvolvimento do projeto foram aplicados conceitos como:
-
-- Estruturas de dados (listas e dicionários);
-- Modularização por funções;
-- Validação de entradas;
-- Controle de fluxo;
-- Regras de negócio;
-- Simulação de processos logísticos;
-- Geração de relatórios operacionais.
-
----
-
-## ▶️ Como executar
+## Como executar
 
 1. Clone este repositório:
 
@@ -101,14 +91,16 @@ cd FluxoNorte
 python fluxonorte.py
 ```
 
----
-
-## 🎓 Contexto acadêmico
+## Contexto acadêmico
 
 Projeto desenvolvido como atividade acadêmica do curso de Engenharia de Software da Pontifícia Universidade Católica de Campinas (PUC Campinas).
 
----
+## Limitações
 
-## 📚 Aprendizados
+- Os dados ficam apenas em memória e se perdem ao encerrar o programa.
+- A limpeza de tela usa `cls`, comando do Windows.
+- Não há testes automatizados.
 
-Este projeto contribuiu para o desenvolvimento de habilidades relacionadas à modelagem de regras de negócio, validação de dados, organização do código e construção de aplicações orientadas à resolução de problemas reais.
+## Licença
+
+[MIT](LICENSE)
